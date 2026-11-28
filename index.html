@@ -292,19 +292,18 @@
   <section class="foto">
     <h2>Tu foto</h2>
     <button class="marco" id="marco" type="button" aria-label="Agregar tu foto">
-      <img id="img" alt="Foto de la hna. Lucero">
+      <img id="img" alt="LUCERO.jpeg">
       <span class="vacio">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/></svg>
-        Toca aquí para agregar tu foto
+       
       </span>
     </button>
-    <input type="file" id="archivo" accept="image/*">
-    <button class="otro" id="cambiar" type="button">Elegir foto</button>
-    <button class="link-btn" id="quitar" type="button" hidden>Quitar</button>
+    <input type="file" id="archivo" accept="iLUCERO.jpeg">
+    
   </section>
   <section class="musica">
     <h2>Una canción para ti</h2>
-    <p>“Es Él” (con Sebastián Alvarado) — Ana y Ricky</p>
+    <p>“PLAY LIST"</p>
 
     <div class="player" id="player"></div>
     <audio class="audio" id="audio" controls preload="none" hidden></audio>
@@ -356,7 +355,7 @@
         img = document.getElementById("img"),
         archivo = document.getElementById("archivo"),
         quitar = document.getElementById("quitar");
-  const KEY = "foto-lucero";
+  const KEY = "LUCERO.jpeg";
 
   function mostrar(url){
     img.src = url; marco.classList.add("tiene"); quitar.hidden = false;
