@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Hna. Lucero</title>
+    <!-- Tipografías estilo editorial y caligráfico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-page: #fdfafb;
+            --card-bg: #ffffff;
+            --pink-pastel: #f7dce6;
+            --pink-accent: #c96488;
+            --lilac-accent: #9b7bb6;
+            --text-dark: #3d3538;
+            --text-muted: #665c60;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f3eaee;
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Hoja estilo revista / carta estética */
+        .editorial-card {
+            background-color: var(--card-bg);
+            max-width: 900px;
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(155, 123, 182, 0.15);
+            padding: 45px 50px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #f0e1e7;
+        }
+
+        /* Decoraciones florales sutiles de fondo */
+        .editorial-card::before {
+            content: "✿";
+            position: absolute;
+            top: 20px;
+            left: 25px;
+            font-size: 2rem;
+            color: var(--pink-pastel);
+        }
+
+        /* Encabezado principal */
+        .header-section {
+            text-align: center;
+            margin-bottom: 35px;
+            position: relative;
+        }
+
+        .subtitle-top {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #d9a7b8;
+            letter-spacing: 2px;
+            margin-bottom: -22px;
+            font-weight: 500;
+        }
+
+        .main-title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4.8rem;
+            color: #3a3235;
+            font-weight: 400;
+            line-height: 1.1;
